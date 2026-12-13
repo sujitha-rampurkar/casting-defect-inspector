@@ -11,7 +11,7 @@
 
 **Try the application here:**
 
-[Open Casting Defect Inspector](https://casting-defect-inspector-bzswqkg9aybppt6ki34e6f.streamlit.app/)
+[Open Casting Defect Inspector](https://casting-defect-inspector-bzswqkg9qybppt6ki34e6f.streamlit.app/)
 
 ## 📌 Project Overview
 
