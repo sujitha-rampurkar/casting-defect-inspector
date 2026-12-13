@@ -61,9 +61,9 @@ The prediction is compared against a configurable decision threshold to classify
 
 ## 📸 Application Screenshots
 
-![Casting Defect Inspector Application](app-screenshot.png)
-![Casting Defect Inspector Application](app-screenshot.png1)
-![Casting Defect Inspector Application](app-screenshot.png2)
+![Casting Defect Inspector Application](app-screenshot.png.png)
+![Casting Defect Inspector Application](app-screenshot.png1.png)
+![Casting Defect Inspector Application](app-screenshot.png2.png)
 
 ## 💻 Installation and Setup
 
